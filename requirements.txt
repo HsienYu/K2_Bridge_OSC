@@ -1,0 +1,9 @@
+# MIDI to OSC Bridge for Allen & Heath XONE:K2 Controller
+# Python package dependencies
+
+# MIDI handling
+mido>=1.3.0
+python-rtmidi>=1.5.0
+
+# OSC (Open Sound Control) communication
+oscpy>=0.6.0
